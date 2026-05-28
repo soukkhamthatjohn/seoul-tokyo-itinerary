@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seoul & Tokyo Travel Planner | Multi-Country Itinerary Builder</title>
+    <meta name="description" content="Plan your dream trip to South Korea and Japan with our interactive travel planner. Customize your travel legs, styles, season, and budget in real time.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Hero Section -->
+        <header class="hero">
+            <div id="hero-bg" class="hero-bg"></div>
+            <div id="hero-tag" class="hero-tag">🏮 Summer Season (Festivals & Energy)</div>
+            <h1>Seoul & Tokyo Explorer</h1>
+            <p>Design a bespoke multi-country itinerary tailored to your flight schedule, travel style, and seasonal goals.</p>
+            
+            <!-- Wizard Customizer -->
+            <div class="wizard glass-panel">
+                <div class="form-group">
+                    <label for="trip-leg">Active Leg</label>
+                    <select id="trip-leg">
+                        <option value="both" selected>Full Trip: Seoul & Tokyo (13 Days)</option>
+                        <option value="seoul">Leg 1: Seoul, South Korea (7 Days)</option>
+                        <option value="tokyo">Leg 2: Tokyo, Japan (6 Days)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="trip-style">Travel Style</label>
+                    <select id="trip-style">
+                        <option value="classic">First-Timer Classic</option>
+                        <option value="culture">Culture & History</option>
+                        <option value="local" selected>Return Traveler (Local & Off-beat)</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Layout -->
+        <main class="dashboard-grid">
+            
+            <!-- Left Column: Daily Itinerary Details -->
+            <section class="itinerary-panel">
+                <div class="panel-header" style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; width: 100%;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                        <h2>
+                            <span id="trip-title">The Golden Route (Classic First-Timer)</span>
+                        </h2>
+                        <span id="day-count-badge" class="badge">10 Days</span>
+                    </div>
+                    <p id="trip-desc" style="font-size: 0.95rem; color: var(--color-text-secondary); line-height: 1.5; margin: 0;"></p>
+                </div>
+                
+                <!-- Dynamic Daily Cards Container -->
+                <div id="itinerary-container">
+                    <!-- Day Cards are injected here dynamically by app.js -->
+                </div>
+            </section>
+
+            <!-- Right Column: Sidebar Interactive Widgets -->
+            <aside class="sidebar">
+                
+                <!-- Map Route Widget -->
+                <section class="widget glass-panel map-widget">
+                    <h3 class="widget-title">🗺️ Interactive Route Map</h3>
+                    <div id="map-mockup" class="map-mockup">
+                        <!-- Dynamic SVG lines & interactive dots are injected here -->
+                    </div>
+                </section>
+
+                <!-- Flight Information Widget -->
+                <section class="widget glass-panel">
+                    <h3 class="widget-title">✈️ Flight Information</h3>
+                    <div class="flight-details" style="font-size: 0.9rem; line-height: 1.5; display: flex; flex-direction: column; gap: 1rem;">
+                        <div style="border-bottom: 1px solid rgba(255, 255, 255, 0.05); padding-bottom: 0.75rem;">
+                            <strong style="color: var(--gold-leaf); display: block; margin-bottom: 0.25rem;">✈️ Leg 1: SFO ➔ Seoul (ICN)</strong>
+                            <div style="color: var(--color-text-secondary);">
+                                Flight: <strong>Air Premia YP112</strong><br>
+                                Cost: <strong>$1,181.43 USD (Roundtrip)</strong><br>
+                                Depart SFO: <strong>17:00</strong><br>
+                                Arrive ICN: <strong>21:40 (+1 Day)</strong>
+                            </div>
+                        </div>
+                        <div style="border-bottom: 1px solid rgba(255, 255, 255, 0.05); padding-bottom: 0.75rem;">
+                            <strong style="color: var(--gold-leaf); display: block; margin-bottom: 0.25rem;">✈️ Leg 2: Seoul (ICN) ➔ Tokyo (NRT)</strong>
+                            <div style="color: var(--color-text-secondary);">
+                                Flight: <strong>Air Premia YP735</strong><br>
+                                Cost: <strong>$273.06 USD (Roundtrip)</strong><br>
+                                Date: <strong>Friday, July 17th</strong><br>
+                                Depart ICN: <strong>13:50</strong><br>
+                                Arrive NRT: <strong>16:30</strong>
+                            </div>
+                        </div>
+                        <div>
+                            <strong style="color: var(--gold-leaf); display: block; margin-bottom: 0.25rem;">✈️ Leg 3: Tokyo (NRT) ➔ Seoul (ICN)</strong>
+                            <div style="color: var(--color-text-secondary);">
+                                Flight: <strong>Air Premia YP736</strong><br>
+                                Cost: <strong>Included in Roundtrip (~$273.06 USD)</strong><br>
+                                Date: <strong>Thursday, July 23rd</strong><br>
+                                Depart NRT: <strong>17:40</strong><br>
+                                Arrive ICN: <strong>20:35</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Hotel Information Widget -->
+                <section class="widget glass-panel">
+                    <h3 class="widget-title">🏨 Lodging Bookings</h3>
+                    <div class="hotel-details" style="font-size: 0.9rem; line-height: 1.5; display: flex; flex-direction: column; gap: 1rem;">
+                        <div style="border-bottom: 1px solid rgba(255, 255, 255, 0.05); padding-bottom: 0.75rem;">
+                            <strong style="color: var(--gold-leaf); display: block; margin-bottom: 0.25rem;">🏨 Leg 1: Seoul, South Korea</strong>
+                            <div style="color: var(--color-text-secondary);">
+                                Hotel: <strong>Crown Park Hotel Myeongdong</strong><br>
+                                Dates: <strong>Saturday, July 11 – Friday, July 17 (6 Nights)</strong>
+                            </div>
+                        </div>
+                        <div>
+                            <strong style="color: var(--gold-leaf); display: block; margin-bottom: 0.25rem;">🏨 Leg 2: Tokyo, Japan</strong>
+                            <div style="color: var(--color-text-secondary);">
+                                Hotel: <strong>sequence MIYASHITA Park / Shibuya</strong><br>
+                                Dates: <strong>Friday, July 17 – Thursday, July 23 (6 Nights)</strong><br>
+                                Cost: <strong>$884.08 USD (Total)</strong><br>
+                                Rate: <strong>~$147.35 USD / Night</strong>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Food & Cafe Spots Widget -->
+                <section class="widget glass-panel">
+                    <h3 class="widget-title" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                        <span>☕ Food & Cafe Spots</span>
+                        <div class="city-toggle-buttons">
+                            <button id="btn-food-seoul" class="toggle-btn active" onclick="toggleFoodCity('seoul')">Seoul</button>
+                            <button id="btn-food-tokyo" class="toggle-btn" onclick="toggleFoodCity('tokyo')">Tokyo</button>
+                        </div>
+                    </h3>
+                    <div class="food-checklist-container">
+                        <!-- Seoul Food Checklist -->
+                        <div id="food-list-seoul" class="food-list-pane active">
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="seoul" data-index="0">
+                                <span class="checklist-text"><strong>Myeongdong Kyoja</strong> <span class="neighborhood-tag">Myeongdong</span><br><small>Michelin knife-cut noodles near your hotel.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="seoul" data-index="1">
+                                <span class="checklist-text"><strong>Fritz Coffee Company</strong> <span class="neighborhood-tag">Mapo</span><br><small>Superb retro-vibes and artisan bakery.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="seoul" data-index="2">
+                                <span class="checklist-text"><strong>Cafe Onion Seongsu</strong> <span class="neighborhood-tag">Seongsu</span><br><small>Industrial-chic bakery famous for Pandoro.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="seoul" data-index="3">
+                                <span class="checklist-text"><strong>Eulji Darak</strong> <span class="neighborhood-tag">Hipjiro</span><br><small>Hidden spicy pasta & omelet in retro alleys.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="seoul" data-index="4">
+                                <span class="checklist-text"><strong>Anthracite Hannam</strong> <span class="neighborhood-tag">Hannam</span><br><small>Roastery set in a moody, minimalist space.</small></span>
+                            </label>
+                        </div>
+                        
+                        <!-- Tokyo Food Checklist -->
+                        <div id="food-list-tokyo" class="food-list-pane">
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="0">
+                                <span class="checklist-text"><strong>Fuglen Tokyo</strong> <span class="neighborhood-tag">Shibuya</span><br><small>Vintage Norwegian coffee near Yoyogi park.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="1">
+                                <span class="checklist-text"><strong>Koffee Mameya</strong> <span class="neighborhood-tag">Omotesando</span><br><small>Bespoke coffee consultation and tastings.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="2">
+                                <span class="checklist-text"><strong>Tatsunoya Ramen</strong> <span class="neighborhood-tag">Shinjuku</span><br><small>Famous for rich pork-bone dipping broth.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="3">
+                                <span class="checklist-text"><strong>Shimokita Soup Curry</strong> <span class="neighborhood-tag">Shimokitazawa</span><br><small>Cozy local curry spots in vintage alleys.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="4">
+                                <span class="checklist-text"><strong>Onibus Coffee</strong> <span class="neighborhood-tag">Meguro</span><br><small>Renovated wooden cafe next to train tracks, famous for pour-overs.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="5">
+                                <span class="checklist-text"><strong>Coffee Supreme Tokyo</strong> <span class="neighborhood-tag">Oku-Shibuya</span><br><small>Excellent New Zealand roaster with outdoor seating and cool merch.</small></span>
+                            </label>
+                            <label class="checklist-item">
+                                <input type="checkbox" data-city="tokyo" data-index="6">
+                                <span class="checklist-text"><strong>INCredible COFFEE</strong> <span class="neighborhood-tag">Koenji</span><br><small>American-wood interior, local graffiti art, and great lattes in vintage Koenji.</small></span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Budget Estimator Widget -->
+                <section class="widget glass-panel">
+                    <h3 class="widget-title">💴 Budget Estimator (USD)</h3>
+                    <div class="budget-estimator">
+                        
+                        <div class="budget-input-group">
+                            <div class="budget-input-header">
+                                <span class="budget-label">Hotel (Per Night)</span>
+                                <span id="val-hotel" class="budget-value">$147</span>
+                            </div>
+                            <input type="range" id="budget-hotel" min="50" max="600" step="1" value="147">
+                        </div>
+
+                        <div class="budget-input-group">
+                            <div class="budget-input-header">
+                                <span class="budget-label">Food (Per Day)</span>
+                                <span id="val-food" class="budget-value">$60</span>
+                            </div>
+                            <input type="range" id="budget-food" min="20" max="250" step="5" value="60">
+                        </div>
+
+                        <div class="budget-input-group">
+                            <div class="budget-input-header">
+                                <span class="budget-label">Local Transport (Per Day)</span>
+                                <span id="val-transport" class="budget-value">$20</span>
+                            </div>
+                            <input type="range" id="budget-transport" min="5" max="100" step="5" value="20">
+                        </div>
+
+                        <div class="budget-input-group">
+                            <div class="budget-input-header">
+                                <span class="budget-label">Shopping & Activities (Per Day)</span>
+                                <span id="val-activities" class="budget-value">$40</span>
+                            </div>
+                            <input type="range" id="budget-activities" min="10" max="300" step="10" value="40">
+                        </div>
+
+                        <div class="budget-input-group">
+                            <div class="budget-input-header">
+                                <span class="budget-label">Estimated Roundtrip Flights</span>
+                                <span id="val-flights" class="budget-value">$1,181</span>
+                            </div>
+                            <input type="range" id="budget-flights" min="400" max="2500" step="1" value="1181">
+                        </div>
+
+                        <div class="budget-total-card">
+                            <div>Estimated Total Trip Cost</div>
+                            <div id="budget-total-amount" class="total-amount">$3,800</div>
+                            <div class="chart-legend">
+                                <div class="legend-item"><span class="legend-color segment-hotel"></span>Hotel</div>
+                                <div class="legend-item"><span class="legend-color segment-food"></span>Food</div>
+                                <div class="legend-item"><span class="legend-color segment-transport"></span>Transport</div>
+                                <div class="legend-item"><span class="legend-color segment-activities"></span>Activities</div>
+                            </div>
+                            <div class="budget-chart">
+                                <div id="segment-hotel" class="chart-segment segment-hotel"></div>
+                                <div id="segment-food" class="chart-segment segment-food"></div>
+                                <div id="segment-transport" class="chart-segment segment-transport"></div>
+                                <div id="segment-activities" class="chart-segment segment-activities"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Packing Checklist Widget -->
+                <section class="widget glass-panel">
+                    <h3 class="widget-title">🧳 Preparation Checklist</h3>
+                    <div class="checklist-widget">
+                        <div class="checklist-progress-bar">
+                            <div id="checklist-progress-fill" class="checklist-progress-fill"></div>
+                        </div>
+                        
+                        <label class="checklist-item">
+                            <input type="checkbox" checked>
+                            <span class="checklist-text">Ensure Passport valid for 6+ months</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Check-in for Air Premia YP112 (SFO ➔ ICN)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Check-in at Crown Park Hotel (Myeongdong)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Check-in for Air Premia YP735 (ICN ➔ NRT)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Check-in for Air Premia YP736 (NRT ➔ ICN)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Check-in at sequence MIYASHITA Park (Shibuya)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Purchase eSIM / pocket Wi-Fi</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Exchange Yen cash (Japan loves cash!)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Pack travel adapter (Type A, two-prong)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Submit Visit Japan Web forms online</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checklist-text">Download Tokyo Disney Resort App & link Park Hopper tickets</span>
+                        </label>
+                    </div>
+                </section>
+
+                <!-- Seasonal Tip Widget -->
+                <section class="widget glass-panel" style="border-color: rgba(212, 175, 55, 0.25);">
+                    <h3 class="widget-title" style="color: var(--gold-leaf);">🏮 Summer Recommendation</h3>
+                    <p id="season-tip-text" class="tips-text" style="font-size: 0.95rem; line-height: 1.5; color: #f7fafc;"></p>
+                </section>
+
+            </aside>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Designed with ❤️ for your upcoming Japan Adventure.</p>
+            <p>Enjoy Tokyo, Kyoto, Osaka, and beyond. Safe Travels! ⛩️</p>
+        </footer>
+
+    </div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>

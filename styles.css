@@ -1,0 +1,735 @@
+/* 
+   Japan Itinerary Planner - Custom Design System
+   Color Palette: Lacquer Red, Gold Leaf, Deep Ink/Charcoal, and Soft White
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg-dark: #07080a;
+    --bg-card: rgba(22, 24, 30, 0.7);
+    --border-color: rgba(255, 255, 255, 0.08);
+    --border-glow: rgba(232, 48, 21, 0.3);
+    
+    --color-text-primary: #f5f6f8;
+    --color-text-secondary: #a0aec0;
+    
+    /* Japanese traditional accents */
+    --lacquer-red: #e83015;
+    --lacquer-red-hover: #ff4d30;
+    --gold-leaf: #d4af37;
+    --gold-leaf-hover: #f3cf65;
+    --moss-green: #4a7c59;
+    --sky-indigo: #4a5568;
+
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    --border-radius-lg: 16px;
+    --border-radius-md: 10px;
+    --font-sans: 'Outfit', 'Noto Sans JP', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(232, 48, 21, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.04) 0%, transparent 40%);
+    background-attachment: fixed;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--lacquer-red);
+}
+
+/* Header & Typography */
+h1, h2, h3, h4 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+}
+
+/* Custom Glassmorphism Utility */
+.glass-panel {
+    background: var(--bg-card);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    transition: var(--transition-smooth);
+}
+
+.glass-panel:hover {
+    border-color: rgba(232, 48, 21, 0.25);
+    box-shadow: 0 12px 40px 0 rgba(232, 48, 21, 0.08);
+}
+
+/* Main Container Layout */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    padding: 5rem 2.5rem;
+    margin-bottom: 3rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: var(--border-radius-lg);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: linear-gradient(135deg, rgba(7, 8, 10, 0.9) 30%, rgba(232, 48, 21, 0.2) 100%), url('mount_fuji.png');
+    background-size: cover;
+    background-position: center;
+    transition: var(--transition-smooth);
+    opacity: 0.85;
+}
+
+.hero-tag {
+    background: rgba(232, 48, 21, 0.2);
+    border: 1px solid var(--lacquer-red);
+    color: #ff9f8f;
+    padding: 0.4rem 1.2rem;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(4px);
+    animation: pulseGlow 3s infinite alternate;
+}
+
+@keyframes pulseGlow {
+    0% {
+        box-shadow: 0 0 5px rgba(232, 48, 21, 0.3);
+    }
+    100% {
+        box-shadow: 0 0 15px rgba(232, 48, 21, 0.6);
+    }
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, #ffffff, #f7d070);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--color-text-secondary);
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+/* Interactive Wizard Form */
+.wizard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 900px;
+    padding: 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gold-leaf);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group select, .form-group input {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    border-radius: var(--border-radius-md);
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    transition: var(--transition-smooth);
+    outline: none;
+    cursor: pointer;
+}
+
+.form-group select:focus, .form-group input:focus {
+    border-color: var(--lacquer-red);
+    box-shadow: 0 0 10px rgba(232, 48, 21, 0.25);
+}
+
+/* Dashboard Grid Layout */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Itinerary Panel (Left Column) */
+.itinerary-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.panel-header h2 {
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.badge {
+    background: var(--lacquer-red);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.badge.gold {
+    background: rgba(212, 175, 55, 0.15);
+    color: var(--gold-leaf);
+    border: 1px solid var(--gold-leaf);
+}
+
+/* Daily Itinerary Cards */
+.day-card {
+    position: relative;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-left: 4px solid var(--lacquer-red);
+}
+
+.day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.day-title {
+    font-size: 1.4rem;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.day-number {
+    font-weight: 800;
+    color: var(--lacquer-red);
+}
+
+.day-destination {
+    font-size: 0.85rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-text-secondary);
+}
+
+/* Image preview in day-card */
+.day-visual {
+    width: 100%;
+    height: 180px;
+    border-radius: var(--border-radius-md);
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin: 0.5rem 0;
+}
+
+.day-activities {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.activity-bullet {
+    width: 8px;
+    height: 8px;
+    background: var(--gold-leaf);
+    border-radius: 50%;
+    margin-top: 0.5rem;
+    flex-shrink: 0;
+    box-shadow: 0 0 5px var(--gold-leaf);
+}
+
+.activity-detail h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.1rem;
+}
+
+.activity-detail p {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.day-tips {
+    display: flex;
+    gap: 1rem;
+    background: rgba(212, 175, 55, 0.05);
+    border: 1px dashed rgba(212, 175, 55, 0.2);
+    border-radius: var(--border-radius-md);
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.tips-icon {
+    color: var(--gold-leaf);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.tips-text {
+    font-size: 0.85rem;
+    color: #e2e8f0;
+}
+
+.tips-text strong {
+    color: var(--gold-leaf);
+}
+
+/* Sidebar Widgets (Right Column) */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.widget {
+    padding: 2rem;
+}
+
+.widget-title {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--gold-leaf);
+}
+
+/* Budget Estimator Styling */
+.budget-estimator {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.budget-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.budget-input-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+.budget-label {
+    color: var(--color-text-secondary);
+}
+
+.budget-value {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Custom range sliders */
+input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--lacquer-red);
+    cursor: pointer;
+    box-shadow: 0 0 5px var(--lacquer-red);
+    transition: transform 0.1s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    background: var(--lacquer-red-hover);
+}
+
+.budget-total-card {
+    background: rgba(232, 48, 21, 0.08);
+    border: 1px solid rgba(232, 48, 21, 0.2);
+    border-radius: var(--border-radius-md);
+    padding: 1.25rem;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.total-amount {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--lacquer-red-hover);
+    line-height: 1.1;
+    margin: 0.5rem 0;
+    text-shadow: 0 0 10px rgba(255, 77, 48, 0.2);
+}
+
+.budget-chart {
+    display: flex;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.05);
+    margin-top: 0.5rem;
+}
+
+.chart-segment {
+    height: 100%;
+    transition: width 0.3s ease;
+}
+
+.segment-hotel { background-color: #ff9f8f; }
+.segment-food { background-color: var(--gold-leaf); }
+.segment-transport { background-color: var(--moss-green); }
+.segment-activities { background-color: #7f9cf5; }
+
+.chart-legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-text-secondary);
+}
+
+.legend-color {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+/* Packing Checklist styling */
+.checklist-widget {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.checklist-progress-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.checklist-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--gold-leaf);
+    box-shadow: 0 0 8px var(--gold-leaf);
+    transition: width 0.3s ease;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.checklist-item:last-child {
+    border-bottom: none;
+}
+
+.checklist-item input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 1.5px solid var(--color-text-secondary);
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+    display: grid;
+    place-content: center;
+    background-color: transparent;
+    transition: var(--transition-smooth);
+}
+
+.checklist-item input[type="checkbox"]::before {
+    content: "✓";
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: var(--bg-dark);
+    transform: scale(0);
+    transition: transform 0.1s ease-in-out;
+}
+
+.checklist-item input[type="checkbox"]:checked {
+    background-color: var(--gold-leaf);
+    border-color: var(--gold-leaf);
+}
+
+.checklist-item input[type="checkbox"]:checked::before {
+    transform: scale(1);
+}
+
+.checklist-text {
+    font-size: 0.9rem;
+    transition: var(--transition-smooth);
+}
+
+.checklist-item.checked .checklist-text {
+    text-decoration: line-through;
+    color: var(--color-text-secondary);
+}
+
+/* Beautiful Interactive Travel Map placeholder */
+.map-widget {
+    overflow: hidden;
+}
+
+.map-mockup {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(180deg, #12151d 0%, #1c202d 100%);
+    border-radius: var(--border-radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Styled interactive route elements */
+.route-svg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.city-dot {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: var(--lacquer-red);
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 10px var(--lacquer-red);
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.city-dot:hover {
+    transform: scale(1.4);
+    background: var(--gold-leaf);
+    box-shadow: 0 0 15px var(--gold-leaf);
+}
+
+.city-label {
+    position: absolute;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 0.1rem 0.4rem;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    pointer-events: none;
+    transform: translate(-50%, -130%);
+    white-space: nowrap;
+}
+
+/* Footer Section */
+footer {
+    text-align: center;
+    padding: 3rem 0;
+    color: var(--color-text-secondary);
+    border-top: 1px solid var(--border-color);
+    margin-top: 4rem;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer strong {
+    color: var(--gold-leaf);
+}
+
+/* Animations and Responsive Styles */
+@media (max-width: 768px) {
+    .hero {
+        padding: 3rem 1.5rem;
+    }
+    
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .wizard {
+        padding: 1rem;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Food & Cafe spots widget styling */
+.city-toggle-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.toggle-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-text-secondary);
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.toggle-btn.active {
+    background: var(--lacquer-red);
+    border-color: var(--lacquer-red);
+    color: #ffffff;
+    box-shadow: 0 0 8px rgba(232, 48, 21, 0.4);
+}
+
+.toggle-btn:hover:not(.active) {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.food-checklist-container {
+    position: relative;
+}
+
+.food-list-pane {
+    display: none;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.food-list-pane.active {
+    display: flex;
+}
+
+.neighborhood-tag {
+    font-size: 0.7rem;
+    background: rgba(212, 175, 55, 0.1);
+    color: var(--gold-leaf);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    padding: 0.05rem 0.35rem;
+    border-radius: 4px;
+    margin-left: 0.4rem;
+    vertical-align: middle;
+}
+
+.food-checklist-container .checklist-text small {
+    display: block;
+    color: var(--color-text-secondary);
+    margin-top: 0.15rem;
+    font-size: 0.75rem;
+    line-height: 1.3;
+}
