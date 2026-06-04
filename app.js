@@ -14,10 +14,11 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Arrival at Incheon (ICN)", desc: "Land on Air Premia YP112. Head directly to check into Crown Park Hotel Myeongdong." },
-                    { name: "Euljiro Industrial Alleys", desc: "Discover printing shops turning into tiny hidden cafes and bars after dark in Hipjiro, right next to Myeongdong." }
+                    { name: "Euljiro 'Hipjiro' Alleys", desc: "Discover industrial printing shops turning into hidden cafes, and check out Ohaiyo Retro Bar, themed like a Japanese supermarket." },
+                    { name: "Hidden Bars & Cyberpunk Neon", desc: "Find Ranch Brewing's hidden door behind a metallic red vending machine, and visit Art Monster's neon entry to try a craft beer flight." }
                 ],
-                food: "Pork Neck Skewers in Euljiro Alleyway",
-                tip: "Crown Park Hotel is a short walk from both Myeongdong's shopping streets and Hipjiro's rooftop bars."
+                food: "Honey-Garlic Fried Chicken at Manseon Hof",
+                tip: "Ranch Brewing and Art Monster both offer convenient tablet ordering. Pour your own flight at Art Monster!"
             },
             {
                 day: 2,
@@ -25,12 +26,12 @@ const itineraryTemplates = {
                 location: "Seoul",
                 image: "seoul_night.png",
                 activities: [
-                    { name: "Seongsu-dong Showrooms", desc: "Browse high-end streetwear pop-ups and local leather craft studios." },
+                    { name: "Seongsu-dong Showrooms & Streetwear", desc: "Browse high-end streetwear pop-ups and the massive 4-story Kith Seoul flagship store, complete with Kith Treats." },
                     { name: "DIY Perfume Studio", desc: "Book a workshop to create your own signature Korean scent." },
-                    { name: "Ttukseom Han River Park", desc: "Walk along the less crowded riverbank and watch the sunset." }
+                    { name: "Vinyl Seongsu / LP Listening", desc: "Wind down at Vinyl Seongsu with your own personal turntable and headphones, or chill at Kompakt Record Bar." }
                 ],
-                food: "Gamjatang (Pork Bone Stew)",
-                tip: "Avoid peak dinner hours (6 PM - 8 PM) at Seongsu's famous eateries to avoid long queues."
+                food: "Gamjatang (Pork Bone Stew) & Kompakt Cocktails",
+                tip: "Kith Seoul flagships can get busy; visit early. End your day relaxing with vinyl records and a cocktail."
             },
             {
                 day: 3,
@@ -39,7 +40,7 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Mangwon Market", desc: "A clean, neighborhood market loved by locals for its hand-cut noodles and croquettes." },
-                    { name: "Mangwon Café hopping", desc: "Visit tiny specialty coffee shops in the quiet residential alleys." }
+                    { name: "Mangwon Café hopping & LP Bars", desc: "Visit specialty coffee shops in the quiet residential alleys, or head to House of Vinyl in Mangwon for retro tunes." }
                 ],
                 food: "Hand-Cut Noodles & Marshmallow Ice Cream",
                 tip: "Mangwon Market is a great, less-crowded alternative to Gwangjang Market."
@@ -58,27 +59,28 @@ const itineraryTemplates = {
             },
             {
                 day: 5,
-                title: "Quiet West Palace Alleys & Tongin Brass Coin Market",
+                title: "Quiet West Palace Alleys & Pil-Dong Art Walk",
                 location: "Seoul",
                 image: "seoul_palace.png",
                 activities: [
                     { name: "Seochon Neighborhood Walk", desc: "Stroll the quieter hanok alleys west of Gyeongbokgung palace, filled with local art galleries." },
+                    { name: "Yesultong (Pil-dong) Art Street", desc: "Wander the creative streets of Pil-dong to see unique outdoor sculptures, vibrant murals, and 'window mini-museums'." },
                     { name: "Tongin Market Box Lunch", desc: "Exchange Won for traditional brass coins to fill a bento lunch box from different market stalls." }
                 ],
                 food: "Yeopjeon Bento (custom lunch box)",
-                tip: "Try the oil-tteokbokki (stir-fried in hot oil) at Tongin Market, unique to this neighborhood."
+                tip: "Yesultong is highly photogenic; keep an eye out for small window exhibitions hidden along the alley."
             },
             {
                 day: 6,
-                title: "Excursion: Incheon Open Port Area",
+                title: "Excursion: Incheon Port & Sindang-dong Cocktails",
                 location: "Seoul",
                 image: "seoul_palace.png",
                 activities: [
                     { name: "Incheon Historic Streets", desc: "Take a day trip to explore Incheon's historic port, 19th-century architecture, and Korea's original Chinatown." },
-                    { name: "Sinchon & Ewha Alleys", desc: "Browse fashion bargains in university neighborhoods back in Seoul." }
+                    { name: "Sindang-dong (Hip-dang-dong) Alleys", desc: "Explore this hot neighborhood. Open the secret post office box wall at Mailroom Cafe, and find the shamanic entrance to Zoo Sindang." }
                 ],
-                food: "Jajangmyeon (Black Bean Noodles - born in Incheon!)",
-                tip: "Visit the Jajangmyeon Museum in Incheon to learn about the history of this comfort food."
+                food: "Jajangmyeon & Zoo Sindang Zodiac Cocktails",
+                tip: "Mailroom looks like a vintage post office but hides a gorgeous tavern interior, and Zoo Sindang features signature drinks themed around the zodiac."
             },
             {
                 day: 7,
@@ -186,10 +188,11 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Arrival at Incheon (ICN)", desc: "Land on Air Premia YP112. Head directly to check into Crown Park Hotel Myeongdong." },
-                    { name: "Euljiro Industrial Alleys", desc: "Discover printing shops turning into tiny hidden cafes and bars after dark in Hipjiro, right next to Myeongdong." }
+                    { name: "Euljiro 'Hipjiro' Alleys", desc: "Discover industrial printing shops turning into hidden cafes, and check out Ohaiyo Retro Bar, themed like a Japanese supermarket." },
+                    { name: "Hidden Bars & Cyberpunk Neon", desc: "Find Ranch Brewing's hidden door behind a metallic red vending machine, and visit Art Monster's neon entry to try a craft beer flight." }
                 ],
-                food: "Pork Neck Skewers in Euljiro Alleyway",
-                tip: "Crown Park Hotel is a short walk from both Myeongdong's shopping streets and Hipjiro's rooftop bars."
+                food: "Honey-Garlic Fried Chicken at Manseon Hof",
+                tip: "Ranch Brewing and Art Monster both offer convenient tablet ordering. Pour your own flight at Art Monster!"
             },
             {
                 day: 2,
@@ -197,11 +200,12 @@ const itineraryTemplates = {
                 location: "Seoul",
                 image: "seoul_night.png",
                 activities: [
-                    { name: "Seongsu-dong Showrooms", desc: "Browse high-end streetwear pop-ups and local leather craft studios." },
-                    { name: "DIY Perfume Studio", desc: "Book a workshop to create your own signature Korean scent." }
+                    { name: "Seongsu-dong Showrooms & Streetwear", desc: "Browse high-end streetwear pop-ups and the massive 4-story Kith Seoul flagship store, complete with Kith Treats." },
+                    { name: "DIY Perfume Studio", desc: "Book a workshop to create your own signature Korean scent." },
+                    { name: "Vinyl Seongsu / LP Listening", desc: "Wind down at Vinyl Seongsu with your own personal turntable and headphones, or chill at Kompakt Record Bar." }
                 ],
-                food: "Gamjatang (Pork Bone Stew)",
-                tip: "Avoid peak dinner hours (6 PM - 8 PM) at Seongsu's famous eateries to avoid long queues."
+                food: "Gamjatang (Pork Bone Stew) & Kompakt Cocktails",
+                tip: "Kith Seoul flagships can get busy; visit early. End your day relaxing with vinyl records and a cocktail."
             },
             {
                 day: 3,
@@ -210,7 +214,7 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Mangwon Market", desc: "A clean, neighborhood market loved by locals for its hand-cut noodles and croquettes." },
-                    { name: "Mangwon Café hopping", desc: "Visit tiny specialty coffee shops in the quiet residential alleys." }
+                    { name: "Mangwon Café hopping & LP Bars", desc: "Visit specialty coffee shops in the quiet residential alleys, or head to House of Vinyl in Mangwon for retro tunes." }
                 ],
                 food: "Hand-Cut Noodles & Marshmallow Ice Cream",
                 tip: "Mangwon Market is a great, less-crowded alternative to Gwangjang Market."
@@ -229,26 +233,28 @@ const itineraryTemplates = {
             },
             {
                 day: 5,
-                title: "Quiet West Palace Alleys & Tongin Brass Coin Market",
+                title: "Quiet West Palace Alleys & Pil-Dong Art Walk",
                 location: "Seoul",
                 image: "seoul_palace.png",
                 activities: [
                     { name: "Seochon Neighborhood Walk", desc: "Stroll the quieter hanok alleys west of Gyeongbokgung palace, filled with local art galleries." },
+                    { name: "Yesultong (Pil-dong) Art Street", desc: "Wander the creative streets of Pil-dong to see unique outdoor sculptures, vibrant murals, and 'window mini-museums'." },
                     { name: "Tongin Market Box Lunch", desc: "Exchange Won for traditional brass coins to fill a bento lunch box from different market stalls." }
                 ],
                 food: "Yeopjeon Bento (custom lunch box)",
-                tip: "Try the oil-tteokbokki (stir-fried in hot oil) at Tongin Market, unique to this neighborhood."
+                tip: "Yesultong is highly photogenic; keep an eye out for small window exhibitions hidden along the alley."
             },
             {
                 day: 6,
-                title: "Excursion: Incheon Open Port Area",
+                title: "Excursion: Incheon Port & Sindang-dong Cocktails",
                 location: "Seoul",
                 image: "seoul_palace.png",
                 activities: [
-                    { name: "Incheon Historic Streets", desc: "Explore Incheon's historic port, 19th-century architecture, and Chinatown." }
+                    { name: "Incheon Historic Streets", desc: "Take a day trip to explore Incheon's historic port, 19th-century architecture, and Korea's original Chinatown." },
+                    { name: "Sindang-dong (Hip-dang-dong) Alleys", desc: "Explore this hot neighborhood. Open the secret post office box wall at Mailroom Cafe, and find the shamanic entrance to Zoo Sindang." }
                 ],
-                food: "Jajangmyeon (Black Bean Noodles)",
-                tip: "Visit the Jajangmyeon Museum in Incheon to learn about the history of this comfort food."
+                food: "Jajangmyeon & Zoo Sindang Zodiac Cocktails",
+                tip: "Mailroom looks like a vintage post office but hides a gorgeous tavern interior, and Zoo Sindang features signature drinks themed around the zodiac."
             },
             {
                 day: 7,
@@ -367,10 +373,10 @@ const itineraryTemplates = {
                 activities: [
                     { name: "Arrival at Incheon (ICN)", desc: "Land at 21:40 on Air Premia YP112 from SFO. Complete immigration and board the AREX Express train." },
                     { name: "Check-in at Crown Park Hotel Myeongdong", desc: "Check into your stylish hotel located in the heart of the Myeongdong shopping district." },
-                    { name: "Late-Night Comfort Food", desc: "Savor a warm bowl of Kimchi stew or Korean fried chicken at a nearby 24-hour eatery." }
+                    { name: "Late-Night Garlic Chicken", desc: "Wander over to nearby Euljiro Nogari Alley to grab warm garlic-crusted honey chicken and draft beer at Manseon Hof." }
                 ],
-                food: "Chimaek (Korean Fried Chicken & Beer)",
-                tip: "Pick up a T-Money card at the airport convenience store for easy transit fares."
+                food: "Chimaek (Garlic Chicken at Manseon Hof & Beer)",
+                tip: "Euljiro (Hipjiro) is right next to Myeongdong and stays lively very late."
             },
             {
                 day: 2,
@@ -387,16 +393,17 @@ const itineraryTemplates = {
             },
             {
                 day: 3,
-                title: "Futuristic Seoul & Riverside Energy",
+                title: "Futuristic Seoul & Streetwear Shopping",
                 location: "Seoul",
                 image: "seoul_night.png",
                 activities: [
                     { name: "Starfield Library (Gangnam)", desc: "See the towering, 13-meter high bookshelves in the center of the COEX mall." },
-                    { name: "Bongeunsa Temple", desc: "Visit a peaceful Buddhist temple in the middle of glittering Gangnam." },
-                    { name: "Yeouido Hangang Park", desc: "Rent a bicycle along the Han River and enjoy a sunset picnic." }
+                    { name: "Apgujeong Rodeo Streetwear Crawl", desc: "Browse high-end streetwear flagships including Stüssy Seoul Chapter, Palace Skateboards, and BAPE Store Dosan." },
+                    { name: "Bongeunsa Temple", desc: "Visit a peaceful Buddhist temple in the middle of Gangnam." },
+                    { name: "Yeouido Hangang Park", desc: "Rent a bicycle along the Han River for a sunset picnic, and check out BAPE Store at The Hyundai Seoul." }
                 ],
                 food: "Hangang Han-River Instant Ramen",
-                tip: "Use the automated ramen cooking machines at the park's convenience stores for a classic local experience."
+                tip: "Apgujeong Rodeo is the main hub for streetwear in Gangnam. Use the automated ramen cookers at Han River!"
             },
             {
                 day: 4,
@@ -405,11 +412,12 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Namsan Seoul Tower", desc: "Ride the cable car up to the peak of Namsan Mountain for 360-degree skyline views." },
-                    { name: "Myeongdong Shopping Street", desc: "Browse endless Korean cosmetics shops and try street foods like cheese tteokbokki." },
-                    { name: "Gwangjang Market", desc: "Sit at a lively stall and eat traditional market food." }
+                    { name: "Myeongdong Shopping Street", desc: "Browse endless Korean cosmetics shops and try street foods." },
+                    { name: "Gwangjang Market", desc: "Sit at a lively stall and eat traditional market food." },
+                    { name: "Euljiro Retro Bar Crawl", desc: "Head to Hipjiro nearby for custom beer flights at Art Monster or check out Ranch Brewing behind the vending machine door." }
                 ],
-                food: "Bindoetteok (Mung Bean Pancakes) & Mayak Kimbap",
-                tip: "Myeongdong cosmetics shops (like Olive Young) offer instant tax refunds; bring your passport!"
+                food: "Bindoetteok & Mayak Kimbap at Gwangjang Market",
+                tip: "Euljiro's hidden bars are a short walk from Myeongdong. Look for the neon lights of Art Monster!"
             },
             {
                 day: 5,
@@ -417,23 +425,24 @@ const itineraryTemplates = {
                 location: "Seoul",
                 image: "seoul_night.png",
                 activities: [
-                    { name: "Seongsu-dong Cafes", desc: "Wander through repurposed industrial red-brick warehouses containing trendy designer cafes and boutiques." },
-                    { name: "Seoul Forest Park", desc: "Take a quiet stroll under tall trees, visiting the deer corral and lake." }
+                    { name: "Seongsu-dong Showrooms & Streetwear", desc: "Wander through repurposed industrial warehouses and check out the 4-story Kith Seoul flagship store." },
+                    { name: "Seoul Forest Park", desc: "Take a quiet stroll under tall trees, visiting the deer corral and lake." },
+                    { name: "Seongsu Vinyl Lounge", desc: "In the evening, grab a cocktail at Kompakt Record Bar or listen to records at Vinyl Seongsu." }
                 ],
-                food: "Gamjatang (Spicy Pork Bone Soup)",
-                tip: "Visit Dior Seongsu or empty showroom pop-ups for cutting-edge architectural photo ops."
+                food: "Gamjatang (Spicy Pork Bone Soup) & Kompakt Cocktails",
+                tip: "Visit Dior Seongsu and Kith early to beat the crowd. Kompakt Record Bar is perfect for vinyl and drinks."
             },
             {
                 day: 6,
-                title: "Historic Excursions or Mountain Hikes",
+                title: "Historic Excursions & Sindang-dong Alleys",
                 location: "Seoul",
                 image: "seoul_palace.png",
                 activities: [
                     { name: "DMZ Half-Day Tour", desc: "Take a morning tour to the Demilitarized Zone, peer into North Korea, and walk the Third Invasion Tunnel." },
-                    { name: "Ikseon-dong Hanok Alleys", desc: "Spend the evening walking through winding alleys containing stylish bakeries and flower cafes." }
+                    { name: "Sindang-dong (Hip-dang-dong) Alleys", desc: "Spend the evening walking through winding alleys. Open the secret post office box wall at Mailroom Cafe and visit Zoo Sindang for zodiac cocktails." }
                 ],
-                food: "Korean BBQ (Samgyeopsal)",
-                tip: "DMZ tours must be booked at least 2 weeks in advance and require passport identification."
+                food: "Korean BBQ (Samgyeopsal) & Sindang Zodiac Cocktails",
+                tip: "DMZ tours must be booked at least 2 weeks in advance. In the evening, explore the trendy shaman-themed bars of Sindang-dong."
             },
             {
                 day: 7,
@@ -544,10 +553,11 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Arrival at Incheon (ICN)", desc: "Land at 21:40 on Air Premia YP112 from SFO. Complete immigration and board the AREX Express train." },
-                    { name: "Check-in at Crown Park Hotel Myeongdong", desc: "Check into your stylish hotel located in the heart of the Myeongdong shopping district." }
+                    { name: "Check-in at Crown Park Hotel Myeongdong", desc: "Check into your stylish hotel located in the heart of the Myeongdong shopping district." },
+                    { name: "Late-Night Garlic Chicken", desc: "Wander over to nearby Euljiro Nogari Alley to grab warm garlic-crusted honey chicken and draft beer at Manseon Hof." }
                 ],
-                food: "Chimaek (Fried Chicken & Beer)",
-                tip: "Pick up a T-Money card at the airport convenience store for easy transit fares."
+                food: "Chimaek (Garlic Chicken at Manseon Hof & Beer)",
+                tip: "Euljiro (Hipjiro) is right next to Myeongdong and stays lively very late."
             },
             {
                 day: 2,
@@ -556,22 +566,25 @@ const itineraryTemplates = {
                 image: "seoul_palace.png",
                 activities: [
                     { name: "Gyeongbokgung Palace", desc: "Rent a traditional Hanbok dress to gain free entry and wander the majestic palace grounds." },
-                    { name: "Bukchon Hanok Village", desc: "Stroll through a preserved neighborhood of traditional wooden courtyard homes dating back to the Joseon Dynasty." }
+                    { name: "Bukchon Hanok Village", desc: "Stroll through a preserved neighborhood of traditional wooden courtyard homes dating back to the Joseon Dynasty." },
+                    { name: "Insadong Antique Street", desc: "Explore traditional art galleries, paper shops, and a wooden tea house." }
                 ],
                 food: "Samgyetang (Ginseng Chicken Soup)",
                 tip: "The palace guard changing ceremony happens daily at 10:00 AM and 2:00 PM."
             },
             {
                 day: 3,
-                title: "Futuristic Seoul & Riverside Energy",
+                title: "Futuristic Seoul & Streetwear Shopping",
                 location: "Seoul",
                 image: "seoul_night.png",
                 activities: [
                     { name: "Starfield Library (Gangnam)", desc: "See the towering, 13-meter high bookshelves in the center of the COEX mall." },
-                    { name: "Yeouido Hangang Park", desc: "Rent a bicycle along the Han River and enjoy a sunset picnic." }
+                    { name: "Apgujeong Rodeo Streetwear Crawl", desc: "Browse high-end streetwear flagships including Stüssy Seoul Chapter, Palace Skateboards, and BAPE Store Dosan." },
+                    { name: "Bongeunsa Temple", desc: "Visit a peaceful Buddhist temple in the middle of Gangnam." },
+                    { name: "Yeouido Hangang Park", desc: "Rent a bicycle along the Han River for a sunset picnic, and check out BAPE Store at The Hyundai Seoul." }
                 ],
                 food: "Hangang Han-River Instant Ramen",
-                tip: "Use the automated ramen cooking machines at the park's convenience stores for a classic local experience."
+                tip: "Apgujeong Rodeo is the main hub for streetwear in Gangnam. Use the automated ramen cookers at Han River!"
             },
             {
                 day: 4,
@@ -580,10 +593,12 @@ const itineraryTemplates = {
                 image: "seoul_night.png",
                 activities: [
                     { name: "Namsan Seoul Tower", desc: "Ride the cable car up to the peak of Namsan Mountain for 360-degree skyline views." },
-                    { name: "Gwangjang Market", desc: "Sit at a lively stall and eat traditional market food." }
+                    { name: "Myeongdong Shopping Street", desc: "Browse endless Korean cosmetics shops and try street foods." },
+                    { name: "Gwangjang Market", desc: "Sit at a lively stall and eat traditional market food." },
+                    { name: "Euljiro Retro Bar Crawl", desc: "Head to Hipjiro nearby for custom beer flights at Art Monster or check out Ranch Brewing behind the vending machine door." }
                 ],
-                food: "Bindoetteok (Mung Bean Pancakes) & Mayak Kimbap",
-                tip: "Myeongdong cosmetics shops (like Olive Young) offer instant tax refunds; bring your passport!"
+                food: "Bindoetteok & Mayak Kimbap at Gwangjang Market",
+                tip: "Euljiro's hidden bars are a short walk from Myeongdong. Look for the neon lights of Art Monster!"
             },
             {
                 day: 5,
@@ -591,22 +606,24 @@ const itineraryTemplates = {
                 location: "Seoul",
                 image: "seoul_night.png",
                 activities: [
-                    { name: "Seongsu-dong Cafes", desc: "Wander through repurposed industrial red-brick warehouses containing trendy designer cafes and boutiques." }
+                    { name: "Seongsu-dong Showrooms & Streetwear", desc: "Wander through repurposed industrial warehouses and check out the 4-story Kith Seoul flagship store." },
+                    { name: "Seoul Forest Park", desc: "Take a quiet stroll under tall trees, visiting the deer corral and lake." },
+                    { name: "Seongsu Vinyl Lounge", desc: "In the evening, grab a cocktail at Kompakt Record Bar or listen to records at Vinyl Seongsu." }
                 ],
-                food: "Gamjatang (Spicy Pork Bone Soup)",
-                tip: "Visit Dior Seongsu or empty showroom pop-ups for cutting-edge architectural photo ops."
+                food: "Gamjatang (Spicy Pork Bone Soup) & Kompakt Cocktails",
+                tip: "Visit Dior Seongsu and Kith early to beat the crowd. Kompakt Record Bar is perfect for vinyl and drinks."
             },
             {
                 day: 6,
-                title: "Historic Excursions or Mountain Hikes",
+                title: "Historic Excursions & Sindang-dong Alleys",
                 location: "Seoul",
                 image: "seoul_palace.png",
                 activities: [
                     { name: "DMZ Half-Day Tour", desc: "Take a morning tour to the Demilitarized Zone, peer into North Korea, and walk the Third Invasion Tunnel." },
-                    { name: "Ikseon-dong Hanok Alleys", desc: "Spend the evening walking through winding alleys containing stylish bakeries and flower cafes." }
+                    { name: "Sindang-dong (Hip-dang-dong) Alleys", desc: "Spend the evening walking through winding alleys. Open the secret post office box wall at Mailroom Cafe and visit Zoo Sindang for zodiac cocktails." }
                 ],
-                food: "Korean BBQ (Samgyeopsal)",
-                tip: "DMZ tours must be booked at least 2 weeks in advance and require passport identification."
+                food: "Korean BBQ (Samgyeopsal) & Sindang Zodiac Cocktails",
+                tip: "DMZ tours must be booked at least 2 weeks in advance. In the evening, explore the trendy shaman-themed bars of Sindang-dong."
             },
             {
                 day: 7,
@@ -753,6 +770,7 @@ const itineraryTemplates = {
                 food: "Sanchae Bibimbap (Mountain Herb Bibimbap)",
                 tip: "Insadong's main street is pedestrian-only on weekends."
             },
+
             {
                 day: 4,
                 title: "National Traditions & Market Tasting",
@@ -760,10 +778,10 @@ const itineraryTemplates = {
                 image: "seoul_palace.png",
                 activities: [
                     { name: "Namdaemun Market Craft Alley", desc: "Discover Seoul's oldest and largest continuous market." },
-                    { name: "Namsangol Hanok Village", desc: "See five restored traditional houses representing different social classes." }
+                    { name: "Namsangol Hanok Village & Yesultong Art", desc: "See five restored traditional houses, and wander the adjacent streets of Pil-dong (Yesultong) to find unique sculptures, wall murals, and mini-museums peeked through windows." }
                 ],
                 food: "Kal-guksu (Hand-cut noodles) & Mandu",
-                tip: "Namdaemun market is vast; stay near the food alley to try direct-cooked dishes."
+                tip: "Yesultong art district is directly integrated into the streets of Pil-dong, right next to the Hanok village."
             },
             {
                 day: 5,
@@ -932,10 +950,10 @@ const itineraryTemplates = {
                 image: "seoul_palace.png",
                 activities: [
                     { name: "Namdaemun Market Craft Alley", desc: "Discover Seoul's oldest and largest continuous market." },
-                    { name: "Namsangol Hanok Village", desc: "See five restored traditional houses representing different social classes." }
+                    { name: "Namsangol Hanok Village & Yesultong Art", desc: "See five restored traditional houses, and wander the adjacent streets of Pil-dong (Yesultong) to find unique sculptures, wall murals, and mini-museums peeked through windows." }
                 ],
                 food: "Kal-guksu (Hand-cut noodles) & Mandu",
-                tip: "Namdaemun market is vast; stay near the food alley to try direct-cooked dishes."
+                tip: "Yesultong art district is directly integrated into the streets of Pil-dong, right next to the Hanok village."
             },
             {
                 day: 5,
